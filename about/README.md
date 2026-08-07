@@ -1,8 +1,8 @@
-# Nombre Apellido
+# José Manuel Gómez
 
 ## Perfil
 
-**Disciplina / formación:**  
+**Disciplina / formación:** Ingeniero en Diseño Magíste en innovación y diseño 
 **Qué hago hoy:**  
 **Qué me gustaría aprender en este curso:**  
 
@@ -20,9 +20,8 @@ Escribe una pregunta pequeña que pueda transformarse en reglas, datos, geometr�
 
 Agrega una imagen local en `assets/images/` y cítala con Markdown, o agrega un link a un proyecto/referencia.
 
-```md
-![Descripción de la imagen](../assets/images/mi-imagen.jpg)
-```
+![Imagen de prueba](../assets/images/strong-destacado.jpg)
+
 
 ## Links
 
